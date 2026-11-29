@@ -14,7 +14,7 @@ Goal is documented, verified competence — not tutorial completion.
 
 ## Case studies
 
-- [Directory lockout via chmod 000](drills/README.md) — execute bit, path traversal, `namei`
+- [Directory lockout via chmod 000](drills/chmod-000.md) — execute bit, path traversal, `namei`
 - [Ownership and access across users](drills/ownership.md) — `chown`, `id`, SUID discovery
 - [Runaway process triage](drills/processes.md) — `ps`, `pgrep`, `kill`, load
 
